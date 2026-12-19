@@ -103,6 +103,17 @@
   .card h3 { margin-bottom: 4px; }
   .card .cost { font-weight: 800; color: var(--green-dark); margin: 0 0 6px; }
   .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  /* Our work gallery (before/after, added 2026-12-19) */
+  .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 18px; align-items: start; }
+  .ba-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 0; }
+  .ba { display: grid; gap: 2px; background: var(--line); }
+  .ba.tall { grid-template-columns: 1fr 1fr; }
+  .ba figure { margin: 0; position: relative; }
+  .ba img { display: block; width: 100%; height: auto; }
+  .ba figcaption { position: absolute; left: 8px; top: 8px; background: rgba(13,15,12,.78); color: #fff; font-size: .75rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; }
+  .ba .after figcaption { background: var(--lime); color: var(--black); }
+  .ba-card p { margin: 0; padding: 10px 12px; color: var(--muted); font-size: .95rem; }
+  #work + .band:not(.soft) { border-top: 1px solid var(--line); }
   .about { display: grid; gap: 18px; align-items: center; }
   .about p { margin: 0 0 10px; }
   .contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 18px; }
@@ -299,6 +310,43 @@
       <div class="card"><h3>Bagging clippings</h3><p class="cost">$5 a bag</p><p>Want the clippings hauled off? Just ask.</p></div>
     </div>
     <p class="hint" style="margin-top:14px">Tall grass (over 8 inches) costs double on the first cut. Mulch and rock prices follow local supplier prices and can change.</p>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Our work</h2>
+    <p class="sub">Real before and after photos from a fall leaf cleanup this October.</p>
+    <div class="work-grid">
+      <figure class="ba-card">
+        <div class="ba">
+          <figure><img src="img/work/cleanup-1-before.jpg" width="1000" height="462" loading="lazy" alt="Back yard by the water before the cleanup"><figcaption>Before</figcaption></figure>
+          <figure class="after"><img src="img/work/cleanup-1-after.jpg" width="1000" height="462" loading="lazy" alt="Back yard by the water after the cleanup"><figcaption>After</figcaption></figure>
+        </div>
+        <p>Back yard by the water: leaves raked up and hauled off, beds cleaned out.</p>
+      </figure>
+      <figure class="ba-card">
+        <div class="ba">
+          <figure><img src="img/work/cleanup-2-before.jpg" width="1000" height="462" loading="lazy" alt="Front walk before the cleanup"><figcaption>Before</figcaption></figure>
+          <figure class="after"><img src="img/work/cleanup-2-after.jpg" width="1000" height="462" loading="lazy" alt="Front walk after the cleanup"><figcaption>After</figcaption></figure>
+        </div>
+        <p>Front walk: leaves cleared off the grass and the stone path.</p>
+      </figure>
+      <figure class="ba-card">
+        <div class="ba">
+          <figure><img src="img/work/cleanup-3-before.jpg" width="1000" height="462" loading="lazy" alt="Along the shore before the cleanup"><figcaption>Before</figcaption></figure>
+          <figure class="after"><img src="img/work/cleanup-3-after.jpg" width="1000" height="462" loading="lazy" alt="Along the shore after the cleanup"><figcaption>After</figcaption></figure>
+        </div>
+        <p>Along the shore: leaves cleared off the concrete and out of the corners.</p>
+      </figure>
+      <figure class="ba-card">
+        <div class="ba tall">
+          <figure><img src="img/work/cleanup-4-before.jpg" width="462" height="1000" loading="lazy" alt="Side yard before the cleanup"><figcaption>Before</figcaption></figure>
+          <figure class="after"><img src="img/work/cleanup-4-after.jpg" width="462" height="1000" loading="lazy" alt="Side yard after the cleanup"><figcaption>After</figcaption></figure>
+        </div>
+        <p>Side yard: a full blanket of leaves, gone.</p>
+      </figure>
+    </div>
   </div>
 </section>
 
